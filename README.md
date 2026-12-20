@@ -1,7 +1,7 @@
 # VLSI Python Scripts
 
 [![tests](https://github.com/Kiran1249/vlsi-python-scripts/actions/workflows/ci.yml/badge.svg)](https://github.com/Kiran1249/vlsi-python-scripts/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![deps](https://img.shields.io/badge/dependencies-none-brightgreen)
 
 Small, dependency-free Python tools that automate the repetitive parts of a chip-design flow: **timing sign-off triage**, **regression log analysis** and **testbench generation**. Every tool has a CLI, an importable API and unit tests.
