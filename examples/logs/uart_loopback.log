@@ -1,0 +1,10 @@
+UVM_INFO @ 0: reporter [RNTST] Running test uart_loopback_test...
+UVM_WARNING tb/uart_mon.sv(88) @ 15020: uvm_test_top.env.mon [MON] glitch on rxd ignored
+UVM_ERROR tb/uart_scb.sv(41) @ 640200: uvm_test_top.env.scb [SCB] data mismatch: exp 0x3c got 0x78
+UVM_ERROR tb/uart_scb.sv(41) @ 1280400: uvm_test_top.env.scb [SCB] data mismatch: exp 0x57 got 0xae
+UVM_ERROR tb/uart_scb.sv(41) @ 1920600: uvm_test_top.env.scb [SCB] data mismatch: exp 0x72 got 0xe4
+UVM_FATAL tb/uart_scb.sv(60) @ 2000000: uvm_test_top.env.scb [SCB] too many errors, stopping
+--- UVM Report Summary ---
+UVM_ERROR :    3
+UVM_FATAL :    1
+$finish called at simulation time 2000000

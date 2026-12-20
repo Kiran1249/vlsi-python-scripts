@@ -1,0 +1,176 @@
+Startpoint: u_core/pc_reg[3]/CK (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: u_core/idex_imm_reg[12]/D (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.000   0.000   clock core_clk (rise edge)
+   0.000   0.000   clock network delay (ideal)
+   0.120   0.120 ^ u_core/CK->Q
+   2.034   2.154 v u_core/idex_imm_reg[12]/D
+           2.154   data arrival time
+
+   2.000   2.000   clock core_clk (rise edge)
+  -0.060   1.940   library setup time
+           1.940   data required time
+---------------------------------------------------------
+           1.940   data required time
+          -2.154   data arrival time
+---------------------------------------------------------
+          -0.214   slack (VIOLATED)
+
+Startpoint: u_core/ifid_instr_reg[5]/CK (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: u_core/exmem_alu_reg[31]/D (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.000   0.000   clock core_clk (rise edge)
+   0.000   0.000   clock network delay (ideal)
+   0.120   0.120 ^ u_core/CK->Q
+   1.982   2.102 v u_core/exmem_alu_reg[31]/D
+           2.102   data arrival time
+
+   2.000   2.000   clock core_clk (rise edge)
+  -0.060   1.940   library setup time
+           1.940   data required time
+---------------------------------------------------------
+           1.940   data required time
+          -2.102   data arrival time
+---------------------------------------------------------
+          -0.162   slack (VIOLATED)
+
+Startpoint: u_core/idex_rs1_reg[2]/CK (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: u_core/pc_reg[30]/D (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.000   0.000   clock core_clk (rise edge)
+   0.000   0.000   clock network delay (ideal)
+   0.120   0.120 ^ u_core/CK->Q
+   1.907   2.027 v u_core/pc_reg[30]/D
+           2.027   data arrival time
+
+   2.000   2.000   clock core_clk (rise edge)
+  -0.060   1.940   library setup time
+           1.940   data required time
+---------------------------------------------------------
+           1.940   data required time
+          -2.027   data arrival time
+---------------------------------------------------------
+          -0.087   slack (VIOLATED)
+
+Startpoint: u_uart/rx_s_reg/CK (rising edge-triggered flip-flop clocked by apb_clk)
+Endpoint: u_uart/shreg_reg[7]/D (rising edge-triggered flip-flop clocked by apb_clk)
+Path Group: apb_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.000   0.000   clock apb_clk (rise edge)
+   0.000   0.000   clock network delay (ideal)
+   0.120   0.120 ^ u_uart/CK->Q
+   9.408   9.528 v u_uart/shreg_reg[7]/D
+           9.528   data arrival time
+
+   10.000   10.000   clock apb_clk (rise edge)
+  -0.060   9.940   library setup time
+           9.940   data required time
+---------------------------------------------------------
+           9.940   data required time
+          -9.528   data arrival time
+---------------------------------------------------------
+           0.412   slack (MET)
+
+Startpoint: u_core/memwb_mem_reg[0]/CK (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: u_core/rf/regs_reg[17][0]/D (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.000   0.000   clock core_clk (rise edge)
+   0.000   0.000   clock network delay (ideal)
+   0.120   0.120 ^ u_core/CK->Q
+   1.785   1.905 v u_core/rf/regs_reg[17][0]/D
+           1.905   data arrival time
+
+   2.000   2.000   clock core_clk (rise edge)
+  -0.060   1.940   library setup time
+           1.940   data required time
+---------------------------------------------------------
+           1.940   data required time
+          -1.905   data arrival time
+---------------------------------------------------------
+           0.035   slack (MET)
+
+Startpoint: in_rxd (rising edge-triggered flip-flop clocked by apb_clk)
+Endpoint: u_uart/rx_meta_reg/D (rising edge-triggered flip-flop clocked by apb_clk)
+Path Group: apb_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.000   0.000   clock apb_clk (rise edge)
+   0.000   0.000   clock network delay (ideal)
+   0.120   0.120 ^ in_rxd/CK->Q
+   7.917   8.037 v u_uart/rx_meta_reg/D
+           8.037   data arrival time
+
+   10.000   10.000   clock apb_clk (rise edge)
+  -0.060   9.940   library setup time
+           9.940   data required time
+---------------------------------------------------------
+           9.940   data required time
+          -8.037   data arrival time
+---------------------------------------------------------
+           1.903   slack (MET)
+
+Startpoint: u_fifo/wptr_reg[2]/CK (rising edge-triggered flip-flop clocked by wclk)
+Endpoint: u_fifo/wfull_reg/D (rising edge-triggered flip-flop clocked by wclk)
+Path Group: wclk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.000   0.000   clock wclk (rise edge)
+   0.000   0.000   clock network delay (ideal)
+   0.120   0.120 ^ u_fifo/CK->Q
+   9.544   9.664 v u_fifo/wfull_reg/D
+           9.664   data arrival time
+
+   10.000   10.000   clock wclk (rise edge)
+  -0.060   9.940   library setup time
+           9.940   data required time
+---------------------------------------------------------
+           9.940   data required time
+          -9.664   data arrival time
+---------------------------------------------------------
+           0.276   slack (MET)
+
+Startpoint: u_core/exmem_alu_reg[9]/CK (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: dmem_addr[9] (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.000   0.000   clock core_clk (rise edge)
+   0.000   0.000   clock network delay (ideal)
+   0.120   0.120 ^ u_core/CK->Q
+   1.839   1.959 v dmem_addr[9]
+           1.959   data arrival time
+
+   2.000   2.000   clock core_clk (rise edge)
+  -0.060   1.940   library setup time
+           1.940   data required time
+---------------------------------------------------------
+           1.940   data required time
+          -1.959   data arrival time
+---------------------------------------------------------
+          -0.019   slack (VIOLATED)
+

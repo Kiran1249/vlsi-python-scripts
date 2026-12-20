@@ -1,0 +1,3 @@
+VCD info: dumpfile build/hazards.vcd opened for output.
+DONE: 27 instructions in 34 cycles (CPI = 1.25)
+PASS  hazards  (31 registers/words match the golden model)

@@ -1,0 +1,10 @@
+=== FIFO constrained-random test: DEPTH=16, 7000 transactions ===
+UVM_INFO @ 0: reporter [RNTST] Running test fifo_random_test...
+UVM_INFO tb/env.sv(52) @ 70010: uvm_test_top.env.scb [SCB] 7000 transactions checked
+--- UVM Report Summary ---
+UVM_INFO :    3
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+TEST PASSED
+$finish called at simulation time 70060

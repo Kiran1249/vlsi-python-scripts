@@ -1,0 +1,23 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  unittest:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest -v
+      - name: Smoke-run the CLIs
+        run: |
+          python -m vlsitools.sta_parser examples/timing.rpt || test $? -eq 1
+          python -m vlsitools.log_analyzer examples/logs/*.log || test $? -eq 1
+          python -m vlsitools.tb_gen examples/rtl/alu.v > /dev/null
